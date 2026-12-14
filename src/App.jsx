@@ -1,12 +1,15 @@
+import { lazy } from "react"
 import { Route,Routes } from "react-router-dom"
 import Layouts from "./Layouts/Layouts"
-import Homepage from "./Pages/Homepage"
+
+const Homepage = lazy(()=> import ("./Pages/Homepage"))
+const Appointment = lazy(()=>import("./Pages/Appointment"))
 function App() {
   return (
     <Routes>
         <Route path="/" element={<Layouts/>} >
         <Route index element={<Homepage/>} />
-            
+        <Route path="appointment" element={<Appointment />}/>
         </Route>
     </Routes>
   )

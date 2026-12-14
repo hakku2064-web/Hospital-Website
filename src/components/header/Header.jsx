@@ -1,9 +1,10 @@
 import { NavLink } from 'react-router-dom'
 import React from 'react'
+import './header.css'
 
 function Header() {
   return (
-    <div>
+    <div className='header'>
       <div className='logo'>
         <h1>Logo</h1>
       </div>
@@ -11,12 +12,12 @@ function Header() {
         <nav className='nav'>
           <ul>
             <li><NavLink to="/">Home</NavLink></li>
-            <li><NavLink to="">Departments</NavLink></li>
-            <li><NavLink to="">Doctors</NavLink></li>
-            <li><NavLink to="">Appointment</NavLink></li>
-            <li><NavLink to="">About Us</NavLink></li>
-            <li><NavLink to="">My Health</NavLink></li>
-              <li><NavLink to="">Contact</NavLink></li>
+            <li><NavLink to="/department">Departments</NavLink></li>
+            <li><NavLink to="/doctor">Doctors</NavLink></li>
+            <li><NavLink to="/appointment">Appointment</NavLink></li>
+            <li><NavLink to="/aboutus">About Us</NavLink></li>
+            <li><NavLink to="/myhealth">My Health</NavLink></li>
+            <li><NavLink to="/contact">Contact</NavLink></li>
             
           </ul>
         </nav>
