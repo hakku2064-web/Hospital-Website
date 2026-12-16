@@ -103,7 +103,7 @@ function Footer() {
               <a href='#linkedin' aria-label="LinkedIn">in</a>
               <a href='#twitter' aria-label="X / Twitter">X</a>
               <a href='#facebook' aria-label="Facebook">f</a>
-              <a href='#instagram' aria-label="Instagram">i</a>
+              <a href='d' aria-label="Instagram">i</a>
             </div>
           </div>
           

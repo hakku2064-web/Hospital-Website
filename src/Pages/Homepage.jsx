@@ -1,8 +1,22 @@
 import React from 'react'
-import Skeletoneffecect from '../Skeleton/Skeletoneffecect'
+import doctorImg from "../assets/doctor.jpg"
 function Homepage() {
   return (
-    <div>Homepage</div>
+    <div>
+      <div hero-section>
+        <div className='hero-image'>
+          <img  src={doctorImg} alt='Image'>
+          </img>
+        </div>
+        <div>
+
+        </div>
+      </div>
+
+
+
+
+    </div>
   )
 }
 
